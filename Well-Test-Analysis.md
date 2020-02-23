@@ -1,5 +1,3 @@
-# Well-Test Analysis
-
 ## Schematic of well-test:
 ![shut in test](https://user-images.githubusercontent.com/51282928/75114146-24217400-5686-11ea-96ad-3f7328ab223c.JPG)
 
