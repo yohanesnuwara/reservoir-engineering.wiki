@@ -1,0 +1,22 @@
+# Well-Test Analysis
+
+## Schematic of well-test:
+![shut in test](https://user-images.githubusercontent.com/51282928/75114146-24217400-5686-11ea-96ad-3f7328ab223c.JPG)
+
+The basis of well-test analysis is understanding of **single-phase-flow in porous media** concepts.
+
+The **purposes** of well-test analysis are to determine **the following** by analyzing the **pressure-transient response**.
+* Reservoir property, permeability `k`
+* Skin damage `s`. Skin damage is the measure of how damaged the well is.
+* Pressure drop `delta_ps` due to skin damage. 
+* Reservoir initial pressure `pi` (from **shut-in well test**)
+
+## Basic Concept
+![pressure transient response](https://user-images.githubusercontent.com/51282928/75114417-4d430400-5688-11ea-8caa-a927e7bed802.JPG)
+
+The pressure-transient response is divided into 3 regions:
+* **Early-time region (ETR)**: the wellbore-storage period (determined from **Horner plot** of **shut-in well test**, see Chapter 7.5)
+* **Middle-time region (MTR)**: where well behaves **infinite-acting** (determined from **semilog plot**, see Chapter 7.2)
+* **Late-time region (LTR)**: where well behaves **finite-acting**, reservoir boundary effects dominate (see Chapter 7.2)
+
+[Useful reference](https://pet-oil.blogspot.com/2016/10/pressure-transient-analysis-in-drawdown.html)
