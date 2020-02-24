@@ -5,8 +5,9 @@ The basis of well-test analysis is understanding of **single-phase-flow in porou
 
 The **purposes** of well-test analysis are to determine **the following** by analyzing the **pressure-transient response**.
 * Reservoir property, permeability `k`
-* Skin damage `s`. Skin damage is the measure of how damaged the well is.
+* Skin factor `s`. Skin factor is the measure of how damaged the well is.
 * Pressure drop `delta_ps` due to skin damage. 
+* Reservoir size `re` and reservoir pore volume `vp` (from **constant-rate drawdown test** and **multirate buildup test**).
 * Reservoir initial pressure `pi` (from **shut-in well test**)
 
 ## Basic Concept
