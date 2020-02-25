@@ -39,4 +39,11 @@ The **purposes** of well-test analysis are to determine **the following** by ana
 
 * **Constant-Rate Buildup Test (Finite-acting analysis)**: Two methods (1) **Nonlinear regression to fit with equation: `pws = c + m * log(t) + m_star * t`**, find `m`, `m_star`, and `c` simultaneously, (2) **Slider's plot of `pws - m_star * delta_t` vs `log(delta_t)`** if `m_star` **is known**. `m_star` is the **pressure decline rate**. `m` is used to calculate `k` and `m_star` to calculate **reservoir pore volume** and **reservoir size**. `s` cannot be determined. 
 
+## Notes
+* It is important to check again the units **must be in oilfield units**. Convert to oilfield unit if units in **SI**.
+* Learn the equations of `k` and `s` for different well-test types. Equations can be different from one type to another. See functions `perm_welltest` (see: [welltest.py](https://github.com/yohanesnuwara/reservoir-engineering/blob/master/Unit%207%20Introduction%20to%20Well-Test%20Analysis/functions/welltest.py)) and [skinfactor.py](https://github.com/yohanesnuwara/reservoir-engineering/blob/master/Unit%207%20Introduction%20to%20Well-Test%20Analysis/functions/skinfactor.py).
+* Check the data 1: sometimes data is in **rate-Bo `qB`**, not in **rate `q`**. In this case, you should check the inputs for function `perm_welltest`. 
+* Check the data 2: sometimes pressure data in `pi-pwf`, not in `pwf`.
+* Check the data 3: in the case if **reservoir thickness `h`** is not known, calculate `kh` not `k`.
+
 [Useful reference](https://pet-oil.blogspot.com/2016/10/pressure-transient-analysis-in-drawdown.html)
