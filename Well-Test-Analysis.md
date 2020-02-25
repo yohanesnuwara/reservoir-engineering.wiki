@@ -35,6 +35,6 @@ The **purposes** of well-test analysis are to determine **the following** by ana
 
 * **Multirate Buildup Test**: **Horner plot of shut-in pressure `pws` vs `log((tp+delta_t)/delta_t)`** to identify **wellbore-storage period or the ETR**, find `m` and `c`. `m` is used to calculate `k` and `c` to calculate `s`.
 
-* **Constant-Rate Buildup Test (Finite-acting analysis)**: Two methods (1) **Nonlinear regression to fit with equation: `pws = c + m * log(t) + m_star * t*`**, find `m`, `m_star`, and `c` simultaneously, (2) **Slider's plot of `pws - m_star * delta_t` vs `log(delta_t)`** if `m_star` **is known**. `m_star` is the **pressure decline**. `m` is used to calculate `k` and `m_star` to calculate **reservoir pore volume** and **reservoir size**. `s` cannot be determined. 
+* **Constant-Rate Buildup Test (Finite-acting analysis)**: Two methods (1) **Nonlinear regression to fit with equation: `pws = c + m * log(t) + m_star * t`**, find `m`, `m_star`, and `c` simultaneously, (2) **Slider's plot of `pws - m_star * delta_t` vs `log(delta_t)`** if `m_star` **is known**. `m_star` is the **pressure decline**. `m` is used to calculate `k` and `m_star` to calculate **reservoir pore volume** and **reservoir size**. `s` cannot be determined. 
 
 [Useful reference](https://pet-oil.blogspot.com/2016/10/pressure-transient-analysis-in-drawdown.html)
