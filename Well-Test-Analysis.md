@@ -12,7 +12,7 @@ The pressure-transient response is divided into 3 regions:
 * **Late-time region (LTR)**: where well behaves **finite-acting**, reservoir boundary effects dominate (see Chapter 7.2)
 
 The **purposes** of well-test analysis are to determine **the following** by analyzing the **pressure-transient response**.
-* Reservoir property, permeability `k`
+* Permeability `k` or permeability-thickness factor `kh`
 * Skin factor `s`. Skin factor is the measure of how damaged the well is.
 * Pressure drop `delta_ps` due to skin damage. 
 * Reservoir size `re` and reservoir pore volume `vp` (from **constant-rate drawdown test** and **multirate buildup test**).
@@ -33,7 +33,9 @@ The **purposes** of well-test analysis are to determine **the following** by ana
 
 * **Constant-Pressure Flow Test**: **Normal plot of `1/q` vs `log(time)`** to find `m` and `c`. `m` is used to calculate `k` and `c` to calculate `s`.
 
-* **Multirate Buildup Test**: **Horner plot of shut-in pressure `pws` vs `log((tp+delta_t)/delta_t)`** to identify **wellbore-storage period or the ETR**, find `m` and `c`. `m` is used to calculate `k` and `c` to calculate `s`.
+* **Constant-Rate Buildup Test (Infinite-acting analysis)**: **Horner plot of shut-in pressure `pws` vs `log((tp+delta_t)/delta_t)`** to identify **wellbore-storage period or the ETR**, find `m` and `c`. `m` is used to calculate `k` and `c` to calculate `s`. `c` also equals to **reservoir initial pressure** `pi`.
+
+* **Multirate Buildup Test**: **Normal plot of `pws` vs `sigma(log((t - t_j-1)/(t - t_j)`** to find `m` and `c`. `m` is used to calculate `k` and `c` to calculate `s`. `c` also equals to **reservoir initial pressure** `pi`.
 
 * **Constant-Rate Buildup Test (Finite-acting analysis)**: Two methods (1) **Nonlinear regression to fit with equation: `pws = c + m * log(t) + m_star * t`**, find `m`, `m_star`, and `c` simultaneously, (2) **Slider's plot of `pws - m_star * delta_t` vs `log(delta_t)`** if `m_star` **is known**. `m_star` is the **pressure decline**. `m` is used to calculate `k` and `m_star` to calculate **reservoir pore volume** and **reservoir size**. `s` cannot be determined. 
 
