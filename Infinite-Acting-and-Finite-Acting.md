@@ -10,4 +10,4 @@ Time to reach finite-acting is `t_finite_acting`. `t_finite_acting` is calculate
 * Calculate `t_Dw_finite = 0.25 * (r_eD**2)` from **Equation 6.13**. 
 * Re-arrange **Equation 6.13** to calculate `t` from `t_Dw`: `t_finite_acting = ((poro * mu_oil * ct * (rw**2) * t_Dw_finite)) / (0.0002637 * k )` in **oilfield units**
 
-Infinite-acting occurs at **flow times < t_finite_acting**, or automatically **flow `t_Dw` < t_Dw_finite`**. When **flow times >= t_finite_acting**, or automatically **flow `t_Dw` >= t_Dw_finite`**, flow/well/reservoir behaves finite-acting. 
+Infinite-acting occurs at **flow times < `t_finite_acting`**, or automatically **flow `t_Dw` < `t_Dw_finite`**. When **flow times >= `t_finite_acting`**, or automatically **flow `t_Dw` >= `t_Dw_finite`**, flow/well/reservoir behaves finite-acting. 
