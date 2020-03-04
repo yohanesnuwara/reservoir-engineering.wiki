@@ -29,3 +29,9 @@ Similarly, if water drive is present the withdrawal over oil/water/formation exp
 The Campbell plot is a very similar diagnostic to Dake, with the exception that it incorporates a gas cap if required. In the Campbell plot, the withdrawal is plotted against withdrawal over total expansion, while the water influx term is neglected. If there is no water influx, the data will plot as a horizontal line. If there is water influx into the reservoir, the withdrawal over total expansion term will increase proportionally to the water influx over total expansion. The Campbell plot can be more sensitive to the strength of the aquifer. In this version of the material balance, using only ET neglects the water and formation compressibility (compaction) term. 
 
 (Source: [Fekete website](http://www.fekete.com/san/webhelp/feketeharmony/harmony_webhelp/content/html_files/reference_material/analysis_method_theory/Material_Balance_Theory.htm))
+
+## More Material Balance Plots in **Sylvester Okotie's Reservoir Engineering Springer Textbook**
+
+![sylvester okotie matbalance plot](https://user-images.githubusercontent.com/51282928/75902883-521b6b00-5e73-11ea-9979-a1c26cb1df0b.PNG)
+
+Gas cap material balance with indicator of aquifer magnitude
