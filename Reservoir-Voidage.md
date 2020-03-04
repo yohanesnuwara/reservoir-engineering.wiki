@@ -1,5 +1,3 @@
-# **Reservoir Voidage**
-
 Reservoir voidage (`F`) is an important parameter to most **material-balance plots**. Reservoir voidage has unit of **res bbl**. The equations of `F` for different types of reservoir are as follows:
 
 * **Dry gas reservoirs**: General equation (9.8) is `F = (Gfgi * Eg) + delta_W + (Gfgi * Bgi * Efw)`. The term `(Gfgi * Bgi * Efw)` can be neglected. In **dry gas reservoirs without waterdrive**, `delta_W` is neglected, so the equation is now reduced to: `F = Gp * Bg` (Eq 9.9)
